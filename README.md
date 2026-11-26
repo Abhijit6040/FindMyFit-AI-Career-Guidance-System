@@ -43,4 +43,4 @@ https://careerfind01.netlify.app/
 - Improve recommendation and assessment experience
 
 ## Author
-Tanvi Kishor Gangurde# FindMyFit-AI-Career-Guidance-System
+Abhijit Gade # FindMyFit-AI-Career-Guidance-System
